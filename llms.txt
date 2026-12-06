@@ -1,0 +1,14 @@
+# dsp-core
+
+> Foundational audio DSP primitives: biquad filters, FFT, convolution, windowing, dynamics, oscillators: allocation-free process paths. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [dsp-core](https://docs.rs/dsp-core): v0.1.1, Foundational audio DSP primitives: biquad filters, FFT, convolution, windowing, dynamics, oscillators: allocation-free process paths
+
+## Docs
+
+- [dsp-core site](https://dsp-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/dsp-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
